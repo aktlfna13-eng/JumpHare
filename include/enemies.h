@@ -13,7 +13,7 @@ struct Enemies_Type {
     RoBatch ro;
     enemies_type_update_fn update;
     float time;
-} Enemies_Type;
+};
 
 
 void enemies_init();
